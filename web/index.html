@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Serenity & Velocity : analyse de risque</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; background: #0b1220; color: #e8eefc; }
+  h1 { margin: 0 0 4px; } .sous-titre { color: #8fa3c7; margin: 0 0 24px; }
+  .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 24px; }
+  .carte { background: #121a2b; border: 1px solid #1f2a44; border-radius: 14px; padding: 20px; }
+  .actifs { color: #8fa3c7; font-size: 14px; }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0; }
+  .kpis div { background: #0b1220; border-radius: 10px; padding: 10px; font-size: 13px; color: #8fa3c7; }
+  .kpis span { display: block; font-size: 22px; font-weight: 700; color: #e8eefc; }
+  img { width: 100%; border-radius: 8px; margin-top: 12px; background: #fff; }
+</style>
+</head>
+<body>
+  <h1>Serenity & Velocity</h1>
+  <p class="sous-titre">Analyse de risque de deux portefeuilles · 2 Md$ · données du 01/07/2024 au 07/11/2025</p>
+  <div class="grille">
+    <section class="carte">
+      <h2>Serenity</h2>
+      <p class="actifs">BND, HYG, IEF, LQD, PG, TLT, JNJ</p>
+      <div class="kpis">
+        <div><span>3.7%</span>Rendement</div>
+        <div><span>7.4%</span>Volatilité</div>
+        <div><span>0.09</span>Sharpe</div>
+        <div><span>65 M$</span>VaR 10j 99 %</div>
+        <div><span>-9.0%</span>Max drawdown</div>
+        <div><span>0.08</span>Bêta</div>
+      </div>
+      <img src="../resultats/Serenity_frontiere.png" alt="Frontière efficiente Serenity">
+      <img src="../resultats/Serenity_base100.png" alt="Base 100 Serenity">
+      <img src="../resultats/Serenity_var_glissante.png" alt="VaR glissante Serenity">
+    </section>
+    <section class="carte">
+      <h2>Velocity</h2>
+      <p class="actifs">MSFT, JPM, GOOGL, AMZN, META, NVDA, TSLA</p>
+      <div class="kpis">
+        <div><span>26.5%</span>Rendement</div>
+        <div><span>29.3%</span>Volatilité</div>
+        <div><span>0.80</span>Sharpe</div>
+        <div><span>251 M$</span>VaR 10j 99 %</div>
+        <div><span>-28.4%</span>Max drawdown</div>
+        <div><span>1.44</span>Bêta</div>
+      </div>
+      <img src="../resultats/Velocity_frontiere.png" alt="Frontière efficiente Velocity">
+      <img src="../resultats/Velocity_base100.png" alt="Base 100 Velocity">
+      <img src="../resultats/Velocity_var_glissante.png" alt="VaR glissante Velocity">
+    </section>
+  </div>
+</body>
+</html>
